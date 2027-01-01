@@ -208,7 +208,7 @@ def generate_with_fallback(client, **kwargs):
     429（額度用完）、401/403（Key 有誤）則直接拋出，換模型也沒用。
     """
     global _model_index
-    import httpx
+    import httpx2 as httpx
     from google.genai import errors
 
     last_error = None
